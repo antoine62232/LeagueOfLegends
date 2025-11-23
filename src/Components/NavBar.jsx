@@ -8,14 +8,26 @@ const NavBar = () => {
     const navigate = useNavigate();
 
     return <>
-    <Navbar expand="lg" className="bg-black" variant="dark" style={{height:"80px", fontSize:"1.2rem", zIndex: 1000}} sticky="top">
-      <Container fluid>
-        <Navbar.Brand className='cursor' onClick={() => { navigate('/') }} ></Navbar.Brand>
-        <img src={logo} alt='Logo League Og Legends'
-        style={{ width: 120, maxHeight: 50, marginRight: "3rem" }}/>
+    <Navbar 
+        expand="lg" 
+        className="bg-black py-3" // AJOUT DE py-3 (Padding vertical) pour donner de l'épaisseur sans bloquer la hauteur
+        variant="dark" 
+        // SUPPRESSION DE height:"80px" pour laisser le menu grandir sur mobile
+        style={{ fontSize:"1.2rem", zIndex: 1000 }} 
+        sticky="top"
+    >
+      <Container fluid className='test'>
+        {/* Navbar.Brand sert de conteneur au logo */}
+        <Navbar.Brand className='cursor' onClick={() => { navigate('/') }}>
+            <img src={logo} alt='Logo League Of Legends'
+            style={{ width: 120, maxHeight: 50, marginRight: "1rem" }}/> {/* Réduction marge droite pour mobile */}
+        </Navbar.Brand>
+
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
+        
         <Navbar.Collapse id="basic-navbar-nav">
-          <Nav className="mx-auto gap-5" style={{fontFamily:"Zen Dots"}} >
+          {/* text-center assure que les liens sont centrés aussi sur mobile quand le menu s'ouvre */}
+          <Nav className="mx-auto gap-4 text-center" style={{fontFamily:"Zen Dots"}} >
 
             <Nav.Link onClick={() => { navigate('/') }}>Accueil</Nav.Link>
             <Nav.Link onClick={() => { navigate('/lore') }}>Lore</Nav.Link>
