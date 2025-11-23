@@ -1,34 +1,34 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import './App.css'
+import HomePage from './Pages/HomePage'
+import 'bootstrap/dist/css/bootstrap.min.css';
+import NavBar from './Components/NavBar';
+import ChampionPage from './Pages/ChampionPage';
+import ChampionDetails from './Pages/ChampionDetails';
+import RegionsPage from './Pages/RegionsPage';
+import RegionDetails from './Pages/RegionDetails';
+import LorePage from './Pages/LorePage';
+import RelationsPage from './Pages/RelationsPage';
+import QuizPage from './Pages/QuizPage';
 
 function App() {
-  const [count, setCount] = useState(0)
 
-  return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+
+  return (<>
+    <BrowserRouter>
+      <NavBar />
+      <Routes>
+        <Route path='/' element={<HomePage />} />
+        <Route path='/lore' element={<LorePage />} />
+        <Route path='/champions' element={<ChampionPage />} />
+        <Route path='/champions/:id' element={<ChampionDetails />} />
+        <Route path='/relations' element={<RelationsPage />} />
+        <Route path='/regions' element={<RegionsPage />} />
+        <Route path='/regions/:id' element={<RegionDetails />} />
+        <Route path='/quiz' element={<QuizPage />} />
+      </Routes>
+    </BrowserRouter>
+  </>
   )
 }
 

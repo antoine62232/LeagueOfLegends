@@ -1,0 +1,78 @@
+{
+  "factions": [
+    {
+      "id": "sentinelles",
+      "name": "Les Sentinelles de la Lumière",
+      "description": "Une organisation d'anciens protecteurs qui luttent contre les ténèbres pour protéger Runeterra.",
+      "regions": ["demacia", "ionia"],
+      "champions": ["Lucian", "Senna", "Akshan"],
+      "image": "sentinelles.jpg"
+    },
+    {
+      "id": "ruine",
+      "name": "La Ruine",
+      "description": "Une force maléfique corrompant tout sur son passage, originaire des Iles Obscures.",
+      "regions": ["Iles Obscures"],
+      "champions": ["Viego"],
+      "image": "laRuine.jpg"
+    }
+  ],
+  "events": [
+    {
+      "id": "guerres_runes",
+      "title": "Les Guerres des Runes",
+      "description": "Une époque de conflits sanglants provoquée par une magie incontrôlée il y a des millénaires.",
+      "date": "Ancienne Histoire",
+      "regions": ["demacia", "freljord", "ionia"],
+      "image": "guerresRunes.png"
+    },
+    {
+      "id": "rupture",
+      "title": "La Rupture",
+      "description": "Un cataclysme causé par de mauvaises expérimentations magiques à Zaun et Piltover.",
+      "date": "Époque récente",
+      "regions": ["zaun", "piltover"],
+      "image": "rupture.jpg"
+    }
+  ],
+  "regions": [
+    {
+      "id": "demacia",
+      "name": "Demacia",
+      "description": "Royaume fondé sur l'honneur, la discipline, et la justice.",
+      "culture": "Population fière et rigoureuse, forte armée, respect des lois.",
+      "mysteries": "Les secrets de ses anciens héros et la magie cachée.",
+      "image": "Demacia.jpg",
+      "champions": ["jarvan_iv", "garen", "lux"]
+    },
+    {
+      "id": "freljord",
+      "name": "Freljord",
+      "description": "Terre glaciale habitée par des tribus guerrières en lutte pour le pouvoir.",
+      "culture": "Survie rude, magie ancienne et divinités de glace.",
+      "mysteries": "Les énigmes du passé gelé et les puissants êtres mythiques.",
+      "image": "Freljord.jpg",
+      "champions": ["ashe", "lissandra", "sejuani"]
+    }
+  ],
+  "characters": [
+    {
+      "id": "viego",
+      "name": "Viego",
+      "title": "Le Roi Déchu",
+      "background": "Obsédé par son amour perdu, il cherche à ramener sa reine à la vie, déclenchant la Ruine.",
+      "region": "Iles Obscures",
+      "faction": "ruine",
+      "image": "viego.png"
+    },
+    {
+      "id": "jarvan_iv",
+      "name": "Jarvan IV",
+      "title": "Le Prince de Demacia",
+      "background": "Héritier au trône de Demacia, déterminé à protéger son royaume contre ses ennemis.",
+      "region": "demacia",
+      "faction": "sentinelles",
+      "image": "jarvanIv.jpg"
+    }
+  ]
+}

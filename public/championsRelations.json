@@ -1,0 +1,117 @@
+{
+  "championsRelations": [
+    {
+      "championId": "Jinx",
+      "championName": "Jinx",
+      "relations": [
+        {
+          "targetId": "Vi",
+          "targetName": "Vi",
+          "type": "Rivalité Fraternelle / Ennemis Jurés",
+          "dynamic": "Jinx est la petite sœur de Vi, séparée par un traumatisme d'enfance. Leur conflit est central à l'histoire de Piltover et Zaun.",
+          "focusRegions": ["Piltover", "Zaun"]
+        },
+        {
+          "targetId": "Caitlyn",
+          "targetName": "Caitlyn",
+          "type": "Ennemi Juré / Chasseur-Proie",
+          "dynamic": "Jinx est la criminelle la plus recherchée de Piltover, et Caitlyn (le shérif) et Vi (son partenaire) sont ses principales adversaires.",
+          "focusRegions": ["Piltover"]
+        }
+      ]
+    },
+    {
+      "championId": "Vi",
+      "championName": "Vi",
+      "relations": [
+        {
+          "targetId": "Caitlyn",
+          "targetName": "Caitlyn",
+          "type": "Alliance Professionnelle / Partenaires",
+          "dynamic": "Vi, ancienne criminelle de Zaun, est la partenaire de Caitlyn au sein de la garde de Piltover. Leur relation évolue vers une amitié forte.",
+          "focusRegions": ["Piltover"]
+        },
+        {
+          "targetId": "Jinx",
+          "targetName": "Jinx",
+          "type": "Rivalité Fraternelle / Tragédie",
+          "dynamic": "La tentative de Vi de capturer ou de raisonner Jinx est un moteur narratif constant, lié à leur passé commun dans les bas-fonds de Zaun.",
+          "focusRegions": ["Zaun"]
+        }
+      ]
+    },
+    {
+      "championId": "Garen",
+      "championName": "Garen",
+      "relations": [
+        {
+          "targetId": "Darius",
+          "targetName": "Darius",
+          "type": "Rivalité Militaire et Idéologique",
+          "dynamic": "Garen (Demacia) et Darius (Noxus) sont les symboles des armées de leurs nations respectives. Leurs affrontements sont souvent des tournants dans les batailles.",
+          "focusRegions": ["Demacia", "Noxus"]
+        },
+        {
+          "targetId": "Lux",
+          "targetName": "Lux",
+          "type": "Famille (Frère-Sœur) / Tension Secrète",
+          "dynamic": "Garen est le fier protecteur de Demacia et s'inquiète pour Lux dont les pouvoirs magiques doivent rester secrets dans le royaume anti-magie.",
+          "focusRegions": ["Demacia"]
+        }
+      ]
+    },
+    {
+      "championId": "Tryndamere",
+      "championName": "Tryndamere",
+      "relations": [
+        {
+          "targetId": "Ashe",
+          "targetName": "Ashe",
+          "type": "Alliance Politique / Mariage de Raison",
+          "dynamic": "Tryndamere est le mari et l'allié d'Ashe. Leur mariage a uni leurs tribus du Freljord, cherchant à apporter la paix à la région.",
+          "focusRegions": ["Freljord"]
+        },
+        {
+          "targetId": "Aatrox",
+          "targetName": "Aatrox",
+          "type": "Haine / Vengeance",
+          "dynamic": "Aatrox a massacré la tribu de Tryndamere et le champion du Freljord est mû par la haine du Darkin.",
+          "focusRegions": ["Freljord"]
+        }
+      ]
+    },
+    {
+      "championId": "Yasuo",
+      "championName": "Yasuo",
+      "relations": [
+        {
+          "targetId": "Yone",
+          "targetName": "Yone",
+          "type": "Rivalité Fraternelle / Rédemption",
+          "dynamic": "Yasuo a été contraint de tuer son frère Yone, mais Yone est revenu du monde des esprits, et ils se battent désormais l'un pour l'autre.",
+          "focusRegions": ["Ionia"]
+        }
+      ]
+    },
+    {
+      "championId": "Lucian",
+      "championName": "Lucian",
+      "relations": [
+        {
+          "targetId": "Senna",
+          "targetName": "Senna",
+          "type": "Alliance Romantique / Partenaires de Chasse",
+          "dynamic": "Lucian et Senna sont mari et femme, unis dans la lutte contre la Brume Noire et Thresh. Senna est revenue de la lanterne de Thresh.",
+          "focusRegions": ["Iles Obscures"]
+        },
+        {
+          "targetId": "Thresh",
+          "targetName": "Thresh",
+          "type": "Ennemi Principal / Vengeance",
+          "dynamic": "Thresh est celui qui a capturé l'âme de Senna, faisant de lui l'ennemi juré du couple, et en particulier de Lucian.",
+          "focusRegions": ["Iles Obscures"]
+        }
+      ]
+    }
+  ]
+}

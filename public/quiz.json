@@ -1,0 +1,246 @@
+
+{
+  "titreQuiz": "Quiz Ultime de Runeterra",
+  "questions": [
+    {
+      "id": 1,
+      "categorie": "Univers / Champion",
+      "question": "Quel champion est connu comme 'Le Fléau du Néant' ?",
+      "reponseCorrecte": "Kha'Zix",
+      "options": [
+        "Kha'Zix",
+        "Cho'Gath",
+        "Vel'Koz",
+        "Malzahar"
+      ]
+    },
+    {
+      "id": 2,
+      "categorie": "Jeu / Objets",
+      "question": "Quel objet mythique a été retiré et permettait aux utilisateurs de lancer une chaîne d'éclairs ?",
+      "reponseCorrecte": "Écho de Luden (anciennement)",
+      "options": [
+        "Écho de Luden (anciennement)",
+        "Statikk Shiv",
+        "Tempête de Luden",
+        "Étincelle Hextech"
+      ]
+    },
+    {
+      "id": 3,
+      "categorie": "Univers / Région",
+      "question": "Laquelle des deux villes jumelles, Piltover ou Zaun, est surnommée 'La Cité du Progrès' ?",
+      "reponseCorrecte": "Piltover",
+      "options": [
+        "Piltover",
+        "Zaun",
+        "Demacia",
+        "Noxus"
+      ]
+    },
+    {
+      "id": 4,
+      "categorie": "Univers / Champion",
+      "question": "Quel est le nom du Darkin emprisonné dans l'arme de Varus, l'archer d'Ionia ?",
+      "reponseCorrecte": "Valmar et Kai (Varus est la fusion de ces deux humains et du Darkin)",
+      "options": [
+        "Valmar et Kai",
+        "Aatrox",
+        "Rhaast",
+        "Naafiri"
+      ]
+    },
+    {
+      "id": 5,
+      "categorie": "Jeu / Carte",
+      "question": "Combien y a-t-il de tourelles de niveau 1 (extérieures) sur la Faille de l'invocateur (sans compter l'Inhibiteur et le Nexus) ?",
+      "reponseCorrecte": "6 (3 sur chaque voie)",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "3"
+      ]
+    },
+    {
+      "id": 6,
+      "categorie": "Univers / Affiliation",
+      "question": "Quelle faction est dirigée par le Triumvirat : Jericho Swain, Darius, et Vladimir ?",
+      "reponseCorrecte": "Noxus",
+      "options": [
+        "Noxus",
+        "Demacia",
+        "Ionia",
+        "Shurima"
+      ]
+    },
+    {
+      "id": 7,
+      "categorie": "Jeu / Compétences",
+      "question": "Quel champion peut faire exploser son corps pour infliger des dégâts magiques, puis réapparaître avec son ultime ?",
+      "reponseCorrecte": "Kog'Maw",
+      "options": [
+        "Kog'Maw",
+        "Sion",
+        "Karthus",
+        "Zyra"
+      ]
+    },
+    {
+      "id": 8,
+      "categorie": "Univers / Région",
+      "question": "Quel est le nom de la Brume noire qui corrompt les Îles Obscures ?",
+      "reponseCorrecte": "La Brume Noire",
+      "options": [
+        "La Brume Noire",
+        "Le Néant",
+        "L'Ombre Éternelle",
+        "Le Brouillard Maudit"
+      ]
+    },
+    {
+      "id": 9,
+      "categorie": "Univers / Champion",
+      "question": "Quel est le véritable prénom de Vi ?",
+      "reponseCorrecte": "Violet",
+      "options": [
+        "Violet",
+        "Victoria",
+        "Vivian",
+        "Viper"
+      ]
+    },
+    {
+      "id": 10,
+      "categorie": "Jeu / Rôles",
+      "question": "Dans le rôle de 'Jungler', quel buff de monstre neutre offre une régénération de PV et un ralentissement aux attaques de base ?",
+      "reponseCorrecte": "Le Monstre Rouge (Héraut de la Flamme)",
+      "options": [
+        "Le Monstre Rouge",
+        "Le Monstre Bleu",
+        "Le Baron Nashor",
+        "Le Dragon Ancestral"
+      ]
+    },
+    {
+      "id": 11,
+      "categorie": "Univers / Champion",
+      "question": "Avant sa mort et sa résurrection en 'Assassin Éternel', qui était l'ancien métier de Yone ?",
+      "reponseCorrecte": "Guerrier/Épéiste de l'école de l'épée d'Ionia",
+      "options": [
+        "Guerrier/Épéiste",
+        "Fermier",
+        "Forgeron",
+        "Mage"
+      ]
+    },
+    {
+      "id": 12,
+      "categorie": "Jeu / Dragons",
+      "question": "Quel type de Dragon élémentaire augmente la vitesse de déplacement et la régénération hors combat ?",
+      "reponseCorrecte": "Dragon Aérial (Vent)",
+      "options": [
+        "Dragon des Nuages",
+        "Dragon Infernal",
+        "Dragon des Montagnes",
+        "Dragon des Océans"
+      ]
+    },
+    {
+      "id": 13,
+      "categorie": "Univers / Région",
+      "question": "Quel royaume est célèbre pour sa tradition anti-magie, utilisant le Pétricite pour ses murs et ses artefacts ?",
+      "reponseCorrecte": "Demacia",
+      "options": [
+        "Demacia",
+        "Noxus",
+        "Freljord",
+        "Targon"
+      ]
+    },
+    {
+      "id": 14,
+      "categorie": "Univers / Champion",
+      "question": "Quel champion est l'impératrice ressuscitée de Shurima ?",
+      "reponseCorrecte": "Sivir",
+      "options": [
+        "Sivir",
+        "Azir",
+        "Cassiopeia",
+        "Taliyah"
+      ]
+    },
+    {
+      "id": 15,
+      "categorie": "Jeu / Objets",
+      "question": "Quel objet légendaire permet aux supports de soigner ou de créer un bouclier sur un allié ?",
+      "reponseCorrecte": "Rédemption",
+      "options": [
+        "Rédemption",
+        "Médaillon de l'Iron Solari",
+        "Vœu du Chevalier",
+        "Creuset de Mikael"
+      ]
+    },
+    {
+      "id": 16,
+      "categorie": "Univers / Affiliation",
+      "question": "Quel ancien gardien de la cité de Shurima est devenu le champion canin de la bibliothèque des Ascendus ?",
+      "reponseCorrecte": "Nasus",
+      "options": [
+        "Nasus",
+        "Renekton",
+        "Azir",
+        "Xerath"
+      ]
+    },
+    {
+      "id": 17,
+      "categorie": "Jeu / Compétences",
+      "question": "Quel sort d'invocateur réduit la portée de vision de l'ennemi et lui inflige des dégâts instantanés ?",
+      "reponseCorrecte": "Fatigue (Exhaust)",
+      "options": [
+        "Fatigue",
+        "Embrasement",
+        "Barrière",
+        "Clarté"
+      ]
+    },
+    {
+      "id": 18,
+      "categorie": "Univers / Champion",
+      "question": "Quel champion est le 'Virtuose', célèbre pour son talent artistique macabre ?",
+      "reponseCorrecte": "Jhin",
+      "options": [
+        "Jhin",
+        "Draven",
+        "Shaco",
+        "Evelynn"
+      ]
+    },
+    {
+      "id": 19,
+      "categorie": "Univers / Région",
+      "question": "Quelle région, anciennement les Îles Bénies, a été maudite par le Roi Déchu ?",
+      "reponseCorrecte": "Les Îles Obscures (Shadow Isles)",
+      "options": [
+        "Les Îles Obscures",
+        "Bilgewater",
+        "Ixtal",
+        "Le Néant"
+      ]
+    },
+    {
+      "id": 20,
+      "categorie": "Jeu / Mécaniques",
+      "question": "Quel est le nom de l'effet qui empêche temporairement une tourelle d'attaquer ?",
+      "reponseCorrecte": "L'Agro (Aggro) de la tourelle",
+      "options": [
+        "Désactivation (Ohmnwrecker)",
+        "Stase",
+        "Silence",
+        "Aveuglement"
+      ]
+    }
+  ]
+}

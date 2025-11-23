@@ -1,0 +1,103 @@
+.region-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.region-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 40px;
+  object-fit: contain;
+  display: block;
+}
+
+.region-details-image-wrapper {
+  width: 100%;
+  max-width: 800px;
+}
+
+
+.championCard{
+    transition: transform 0.1 ease;
+    cursor: pointer;
+}
+
+.championCard:hover {
+    transform: scale(1.1);
+    box-shadow: 5px 5px 20px rgba(255, 166, 0, 0.9);
+}
+
+h1 {
+    font-family: "Cinzel";
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 60px;
+    background: radial-gradient(circle, #FFFFFF 0%, #F0F0F0 75%);
+    padding: 20px 0;
+    width: 100%;
+}
+
+h2 {
+    font-family: "Cinzel";
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+p{
+    font-family: "League Spartan";
+}
+
+.resume-page {
+    font-family: "League Spartan", sans-serif;
+    text-align: center;
+    font-size: 1.7rem;
+    margin-top: 40px;
+    font-style: italic;
+    margin-bottom: 40px;
+
+
+}
+
+.lore-text {
+    font-family: "League Spartan", sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.lore-lien {
+    text-decoration: none;
+    color: #FFA600;
+}
+
+/* Champion Card in Region Details */
+.region-champion-card {
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.region-champion-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1; /* Ensure it pops over others */
+}
+
+
+.skin-image {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.skin-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
